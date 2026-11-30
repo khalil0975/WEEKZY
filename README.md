@@ -18,3 +18,11 @@ Dit is een mobiele webapp (PWA). Je hebt geen Expo of computer nodig.
 - Afspraken lokaal bewaren in de browser van dit toestel.
 
 Let op: dit is een installeerbare webapp, geen native APK. De gegevens worden nog niet gesynchroniseerd tussen toestellen. De tabs Taken, School en Instellingen worden later uitgewerkt.
+
+
+## Nieuw in deze versie
+- Tik op een bestaande afspraak om ze te bewerken.
+- Pas naam, categorie, extra informatie, startuur en einduur aan.
+- Verwijder een afspraak vanuit het bewerkscherm.
+- Start- en einduur gebruiken moderne uur- en minutenkeuzelijsten (minuten per 5), niet de oude klokselectie.
+- Het einduur moet later zijn dan het startuur.

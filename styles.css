@@ -8,3 +8,21 @@ header,.heading,.dayhead,.dialoghead{display:flex;justify-content:space-between;
 .empty{background:var(--panel);border-radius:15px;padding:24px;text-align:center}.empty p{color:var(--muted);font-size:12px;line-height:1.5}.empty button,.save{background:var(--blue);color:white;border:0;border-radius:10px;padding:12px;font-weight:800}
 nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(100%,620px);display:flex;justify-content:space-around;background:#121d2c;border-top:1px solid #29374a;padding:12px 5px max(10px,env(safe-area-inset-bottom))}nav button{background:none;border:0;color:var(--muted);font-size:19px;display:flex;flex-direction:column;align-items:center;gap:4px}nav small{font-size:9px}nav .active{color:#69a5ff}
 dialog{margin:auto auto 0;width:min(100%,620px);max-width:none;border:1px solid #34445a;border-radius:22px 22px 0 0;background:#172335;color:white;padding:0}dialog::backdrop{background:#000a}form{padding:22px 20px max(25px,env(safe-area-inset-bottom))}.dialoghead{margin-bottom:15px}.dialoghead h2{margin:0;font-size:21px}.dialoghead button{background:none;border:0;color:var(--muted);font-size:25px}label{display:block;color:#d5deea;font-size:11px;font-weight:700;margin:12px 0}input,select{display:block;width:100%;margin-top:7px;padding:12px;border:1px solid #35465d;border-radius:10px;background:var(--panel);color:white;font:inherit}.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.save{width:100%;margin-top:14px}.note{text-align:center;color:var(--muted);font-size:10px}
+
+/* MYWEEK editor upgrade: tappable events and modern hour/minute selectors */
+.event-button{width:100%;padding:0;border:0;background:transparent;text-align:left;color:inherit;cursor:pointer}
+.event-button:focus-visible{outline:2px solid #8dbaff;outline-offset:3px;border-radius:14px}
+.dialoghead .eyebrow{color:#8dbaff;font-size:9px;letter-spacing:1.5px;font-weight:800;margin:0 0 5px}
+.dialoghead h2{margin:0;font-size:21px}
+.close-x{background:none;border:0;color:var(--muted);font-size:27px;padding:2px 6px}
+.time-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.time-fields fieldset{min-width:0;border:1px solid #35465d;border-radius:12px;padding:9px 10px 11px;margin:0;background:#1b293b}
+.time-fields legend{color:#d5deea;font-size:11px;font-weight:750;padding:0 5px}
+.time-pickers{display:flex;align-items:center;justify-content:center;gap:5px}
+.time-pickers select{appearance:none;-webkit-appearance:none;margin:0;width:58px;text-align:center;text-align-last:center;background:#26364b;border:1px solid #40536d;border-radius:9px;padding:11px 3px;color:#fff;font-size:18px;font-weight:800}
+.time-pickers span{font-size:19px;font-weight:800;color:#9eb2cc}
+.dialog-actions{display:grid;grid-template-columns:auto 1fr;gap:10px;margin-top:18px}
+.dialog-actions .save{margin:0}
+.delete-button{border:1px solid #75434b;background:#38232b;color:#ffc2c8;border-radius:10px;padding:12px 14px;font-weight:750}
+.delete-button[hidden]{display:none}
+@media(max-width:360px){.time-fields{gap:6px}.time-pickers select{width:52px;font-size:16px}}

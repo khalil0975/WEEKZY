@@ -11,8 +11,16 @@
 <div id="events"></div>
 <nav><button class="active">▦<small>Week</small></button><button>☑<small>Taken</small></button><button>▤<small>School</small></button><button>⚙<small>Instellingen</small></button></nav>
 </main>
-<dialog id="dlg"><form id="form"><div class="dialoghead"><h2>Nieuwe activiteit</h2><button type="button" id="close">×</button></div>
+<dialog id="dlg"><form id="form">
+<div class="dialoghead"><div><p class="eyebrow">PLANNING</p><h2 id="dialog-title">Nieuwe activiteit</h2></div><button type="button" id="close" class="close-x" aria-label="Sluiten">×</button></div>
 <label>Naam<input id="title" required maxlength="70" placeholder="Bijv. Engels studeren"></label>
-<div class="two"><label>Uur<input id="time" type="time" value="09:00" required></label><label>Categorie<select id="category"><option>School</option><option>Werk</option><option>Examen</option><option>Persoonlijk</option></select></label></div>
-<label>Extra informatie<input id="detail" maxlength="100" placeholder="Optioneel"></label><button class="save">Activiteit opslaan</button><p class="note">Afspraken worden op dit toestel bewaard.</p></form></dialog>
+<div class="time-fields">
+  <fieldset><legend>Startuur</legend><div class="time-pickers"><select id="start-hour" aria-label="Startuur"></select><span>:</span><select id="start-minute" aria-label="Startminuten"></select></div></fieldset>
+  <fieldset><legend>Einduur</legend><div class="time-pickers"><select id="end-hour" aria-label="Einduur"></select><span>:</span><select id="end-minute" aria-label="Eindminuten"></select></div></fieldset>
+</div>
+<label>Categorie<select id="category"><option>School</option><option>Werk</option><option>Examen</option><option>Persoonlijk</option></select></label>
+<label>Extra informatie<input id="detail" maxlength="100" placeholder="Bijv. lokaal 2.14 (optioneel)"></label>
+<div class="dialog-actions"><button type="button" id="delete-event" class="delete-button">Verwijderen</button><button class="save" type="submit">Opslaan</button></div>
+<p class="note">Selecteer het uur en de minuten via de keuzelijsten.</p>
+</form></dialog>
 <script src="./app.js"></script></body></html>
